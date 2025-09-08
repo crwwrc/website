@@ -1,0 +1,9 @@
+body{
+    background-color: grey;
+}
+h1 {
+    border: 20px solid;
+    border-radius: 20px;
+    color: orange;
+    text-align: center;
+}
